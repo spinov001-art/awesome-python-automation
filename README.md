@@ -11,6 +11,7 @@
 | [beautifulsoup4](https://www.crummy.com/software/BeautifulSoup/) | HTML parsing | `pip install beautifulsoup4` |
 | [scrapy](https://scrapy.org/) | Web scraping framework | `pip install scrapy` |
 | [playwright](https://playwright.dev/python/) | Browser automation | `pip install playwright` |
+| [hauntapi](https://pypi.org/project/hauntapi/) | Structured web extraction from URL + prompt | `pip install hauntapi` |
 | [selenium](https://selenium-python.readthedocs.io/) | Browser automation (legacy) | `pip install selenium` |
 
 ## 📁 File & Document Automation
